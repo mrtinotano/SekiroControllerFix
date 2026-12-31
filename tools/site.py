@@ -2,7 +2,7 @@
 import html, json, re
 from readme import T, FAQ, NAMES, ROOT, URL, SITE, KOFI
 NEXUS = "https://www.nexusmods.com/sekiro/mods/3094"
-ZIP = URL + "/releases/latest/download/SekiroControllerFix.zip"
+RELEASE = URL + "/releases/latest"
 HREFLANG = {"pt": "pt-BR", "zh": "zh-Hans", "zh-TW": "zh-Hant"}
 # <title> and meta description: the words people search for
 SEO = {
@@ -45,7 +45,7 @@ def page(l):
     li = lambda xs: "".join(f"<li>{p(x)}</li>" for x in xs)
     rows = "".join(f"<tr><td>{p(r)}</td><td>{'✅ ' + t['yes'] if i in (0, 3) else '❌ ' + t['no']}</td></tr>" for i, r in enumerate(t["rows"]))
     ld = [{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sekiro Controller Fix", "description": desc, "url": link(l),
-           "applicationCategory": "GameApplication", "operatingSystem": "Windows", "downloadUrl": ZIP, "image": SITE + "banner.jpg", "isAccessibleForFree": True,
+           "applicationCategory": "GameApplication", "operatingSystem": "Windows", "downloadUrl": RELEASE, "image": SITE + "banner.jpg", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "mrtinotano", "url": "https://github.com/mrtinotano"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}]
     nav = "".join(f'<a href="{link(x)}" lang="{HREFLANG.get(x, x)}"{" aria-current=page" if x == l else ""}>{n}</a>' for x, n in NAMES.items())
@@ -68,7 +68,7 @@ def page(l):
 <img src="{SITE}banner.jpg" width="1280" height="720" alt="Sekiro Controller Fix">
 <h1>{e(title)}</h1>
 <p><b>{p(t['tag'])}</b> {p(t['sub'])}</p>
-<div class="go"><a href="{ZIP}">{p(t['dl'])}</a><a href="{NEXUS}">Nexus Mods</a><a href="{URL}">GitHub</a></div>
+<div class="go"><a href="{RELEASE}">{p(t['dl'])}</a><a href="{NEXUS}">Nexus Mods</a><a href="{URL}">GitHub</a></div>
 <h2>{p(t['h_sym'])}</h2><p>{p(t['sym'])}</p>
 <h2>{p(t['h_inst'])}</h2><ol>{li(t['inst'])}</ol><p>{p(t['rem'])}</p>
 <h2>{p(t['h_why'])}</h2><p>{p(t['why'])}</p><ul>{li([t['why1'], t['why2']])}</ul><p>{p(t['why3'])}</p>
