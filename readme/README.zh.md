@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../docs/banner.png" width="860" alt="修复 PC 版《只狼：影逝二度》完全检测不到手柄的问题。">
+  <img src="../docs/banner.jpg" width="860" alt="修复 PC 版《只狼：影逝二度》完全检测不到手柄的问题。">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>

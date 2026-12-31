@@ -302,7 +302,7 @@ def page(lang):
     badge = "https://img.shields.io"
     s = f"""<!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="{up}docs/banner.png" width="860" alt="{t['tag']}">
+  <img src="{up}docs/banner.jpg" width="860" alt="{t['tag']}">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>

@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../docs/banner.png" width="860" alt="PC판 세키로(Sekiro: Shadows Die Twice)가 컨트롤러를 전혀 인식하지 못하는 문제를 고칩니다.">
+  <img src="../docs/banner.jpg" width="860" alt="PC판 세키로(Sekiro: Shadows Die Twice)가 컨트롤러를 전혀 인식하지 못하는 문제를 고칩니다.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>

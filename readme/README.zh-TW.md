@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../docs/banner.png" width="860" alt="修正 PC 版《隻狼：暗影雙死》完全偵測不到控制器的問題。">
+  <img src="../docs/banner.jpg" width="860" alt="修正 PC 版《隻狼：暗影雙死》完全偵測不到控制器的問題。">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>

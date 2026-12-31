@@ -45,7 +45,7 @@ def page(l):
     li = lambda xs: "".join(f"<li>{p(x)}</li>" for x in xs)
     rows = "".join(f"<tr><td>{p(r)}</td><td>{'✅ ' + t['yes'] if i in (0, 3) else '❌ ' + t['no']}</td></tr>" for i, r in enumerate(t["rows"]))
     ld = [{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sekiro Controller Fix", "description": desc, "url": link(l),
-           "applicationCategory": "GameApplication", "operatingSystem": "Windows", "downloadUrl": ZIP, "image": SITE + "banner.png", "isAccessibleForFree": True,
+           "applicationCategory": "GameApplication", "operatingSystem": "Windows", "downloadUrl": ZIP, "image": SITE + "banner.jpg", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "mrtinotano", "url": "https://github.com/mrtinotano"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}]
     nav = "".join(f'<a href="{link(x)}" lang="{HREFLANG.get(x, x)}"{" aria-current=page" if x == l else ""}>{n}</a>' for x, n in NAMES.items())
@@ -58,14 +58,14 @@ def page(l):
 {ALT}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Sekiro Controller Fix">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{link(l)}">
-<meta property="og:image" content="{SITE}banner.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta property="og:image" content="{SITE}banner.jpg"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
 <style>{CSS}</style></head><body>
 <nav>{nav}</nav>
 <main>
-<img src="{SITE}banner.png" width="1280" height="720" alt="Sekiro Controller Fix">
+<img src="{SITE}banner.jpg" width="1280" height="720" alt="Sekiro Controller Fix">
 <h1>{e(title)}</h1>
 <p><b>{p(t['tag'])}</b> {p(t['sub'])}</p>
 <div class="go"><a href="{ZIP}">{p(t['dl'])}</a><a href="{NEXUS}">Nexus Mods</a><a href="{URL}">GitHub</a></div>

@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../docs/banner.png" width="860" alt="Corrige Sekiro: Shadows Die Twice não detectar nenhum controle no PC.">
+  <img src="../docs/banner.jpg" width="860" alt="Corrige Sekiro: Shadows Die Twice não detectar nenhum controle no PC.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
