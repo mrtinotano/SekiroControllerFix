@@ -1,0 +1,31 @@
+name: It worked / it did not work
+description: Tell us how the fix went on your PC. Both answers help.
+body:
+  - type: dropdown
+    id: result
+    attributes:
+      label: With the mod installed, does the controller work?
+      options: ["Yes, and it did not before", "No, it still does nothing", "Partly", "Something else broke"]
+    validations:
+      required: true
+  - type: input
+    id: pad
+    attributes:
+      label: Controller, and how it is connected
+      placeholder: Xbox Series pad, USB
+    validations:
+      required: true
+  - type: dropdown
+    id: steaminput
+    attributes:
+      label: Steam Input for Sekiro
+      options: ["Enabled", "Disabled", "Default / I don't know"]
+  - type: textarea
+    id: devices
+    attributes:
+      label: Other game controllers Windows sees
+      description: Press Win+R, type joy.cpl, press Enter, and list what appears there. Virtual ones (vJoy, analog keyboards...) matter most.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else (other mods, what exactly happens)

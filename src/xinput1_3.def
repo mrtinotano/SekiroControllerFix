@@ -1,0 +1,6 @@
+LIBRARY xinput1_3
+EXPORTS
+  XInputGetState=PadGetState @2
+  XInputSetState=PadSetState @3
+  XInputGetCapabilities=PadGetCaps @4
+  XInputEnable=PadEnable @5

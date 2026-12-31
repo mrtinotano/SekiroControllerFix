@@ -1,0 +1,53 @@
+[size=5][b]Sekiro Controller Fix[/b][/size]
+
+Fixes Sekiro not detecting [b]any[/b] controller on some PCs. One file, nothing to configure.
+
+[size=4][b]Is this your problem?[/b][/size]
+Windows and other games see your controller, but Sekiro ignores it. Another controller, reinstalling or reconnecting changes nothing, and the same controller works in Sekiro on another PC.
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Extract [i]xinput1_3.dll[/i] into the folder where [i]sekiro.exe[/i] is (Steam: right-click Sekiro > Manage > Browse local files).
+[*]Play.
+[/list]
+To remove it, delete [i]xinput1_3.dll[/i] from that folder. No game file is modified. It does not use the [i]dinput8.dll[/i] name, so it can sit next to Mod Engine.
+
+[size=4][b]Why it happens[/b][/size]
+Sekiro lists the DirectInput controllers and asks Windows (through WMI) which of them are Xbox controllers, to read those through XInput. Two things in the PC break that:
+[list]
+[*][b]Another device registers as a controller[/b] (vJoy and other virtual controllers, some analog keyboards, duplicated entries). If it comes first, the game opens it and ignores your real controller.
+[*][b]The WMI query fails.[/b] The game then opens the Xbox controller through DirectInput and does not respond to it.
+[/list]
+Both depend on the PC, not on the controller. That is why changing it does not help.
+
+[size=4][b]What the mod does[/b][/size]
+[list]
+[*]Hides every DirectInput controller from the game, so no other device can take your place and the WMI query is not needed.
+[*]Shows the game one XInput controller that is always connected, and feeds it from the one you are using. You can turn it on, unplug it or switch to another while playing.
+[/list]
+
+[size=4][b]Tested[/b][/size]
+Inside Sekiro 1.06, on one PC, with a wired Xbox controller and Steam Input:
+[list]
+[*]Nothing simulated, without the mod: the controller responds.
+[*]Phantom controller, without the mod: no response.
+[*]Broken WMI query, without the mod: no response.
+[*]Both problems at once, with the fix: the controller responds, also after reconnecting it and after Alt+Tab.
+[/list]
+The problems were [b]simulated[/b]. If you have the real bug, please leave a comment saying whether it worked, which controller you use and what [i]joy.cpl[/i] lists. A "no" helps as much as a "yes".
+
+[size=4][b]Known limitations[/b][/size]
+[list]
+[*]PlayStation, Switch and other non-Xbox controllers need Steam Input enabled for Sekiro.
+[*]It cannot help if Windows or Steam do not see the controller either.
+[*]It cannot be combined with another mod that uses the [i]xinput1_3.dll[/i] name.
+[*]The DLL is not signed, so an antivirus may complain. The source is on GitHub and you can build it yourself.
+[/list]
+
+[size=4][b]Support[/b][/size]
+The mod is free. If it let you play and you want to thank the work, you can [url=https://ko-fi.com/adriamartin]buy me a coffee on Ko-fi[/url]. Thank you!
+
+[size=4][b]Source and bug reports[/b][/size]
+Source code and issues, and this page in 11 languages: [url=https://github.com/mrtinotano/SekiroControllerFix]GitHub[/url].
+
+Fan-made, not affiliated with or endorsed by FromSoftware or Activision.
