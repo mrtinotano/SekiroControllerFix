@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="Исправляет ошибку, из-за которой Sekiro: Shadows Die Twice на ПК не видит ни один геймпад.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Скачать мод</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">Расскажите, помогло ли</a> ·
   <a href="https://ko-fi.com/adriamartin">Поддержать</a>
 </p>
@@ -76,6 +77,16 @@ Sekiro получает список геймпадов DirectInput и спра�
 - Его нельзя совместить с другим модом, использующим имя `xinput1_3.dll`.
 - DLL не подписана, поэтому антивирус может ругаться. Исходный код здесь, её можно собрать самостоятельно.
 
+## Частые вопросы
+**Sekiro не видит мой геймпад Xbox. Мод поможет?**<br>
+Если Windows и другие игры видят геймпад, а игнорирует его только Sekiro, мод сделан именно для этого случая.
+
+**Работает ли он с геймпадами PS4, PS5 (DualSense) или Switch Pro?**<br>
+Через Steam Input: в Steam правый клик по Sekiro > Свойства > Контроллер, затем включите его. Пока мод проверен только с геймпадом Xbox.
+
+**Как понять, что виновато другое устройство?**<br>
+Нажмите Win+R, введите `joy.cpl` и нажмите Enter. Если в списке есть что-то кроме вашего геймпада, возможно, Sekiro слушает именно это устройство.
+
 ## Отзывы
 Помогло или нет? [Создайте issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ Sekiro получает список геймпадов DirectInput и спра�
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>Фанатский проект, не связан с FromSoftware и Activision и не одобрен ими.</sub>
+
+<sub>Sekiro не видит геймпад, Sekiro не работает геймпад ПК, Sekiro не видит джойстик, Sekiro геймпад Xbox, Sekiro геймпад PS4, Sekiro DualSense</sub>

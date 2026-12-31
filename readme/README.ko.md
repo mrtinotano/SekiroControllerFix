@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="PC판 세키로(Sekiro: Shadows Die Twice)가 컨트롤러를 전혀 인식하지 못하는 문제를 고칩니다.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>모드 다운로드</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">결과 알려주기</a> ·
   <a href="https://ko-fi.com/adriamartin">후원하기</a>
 </p>
@@ -76,6 +77,16 @@ Windows와 다른 게임은 컨트롤러를 인식하는데 세키로만 무시�
 - `xinput1_3.dll`이라는 이름을 쓰는 다른 모드와 함께 쓸 수 없습니다.
 - DLL에 서명이 없어 백신이 경고할 수 있습니다. 소스가 여기 있으니 직접 빌드할 수 있습니다.
 
+## 자주 묻는 질문
+**세키로가 Xbox 컨트롤러를 인식하지 못합니다. 이걸로 해결되나요?**<br>
+Windows와 다른 게임은 컨트롤러를 인식하는데 세키로만 무시한다면, 바로 그런 경우를 위해 만든 모드입니다.
+
+**PS4, PS5(DualSense), Switch Pro 컨트롤러도 되나요?**<br>
+Steam 입력을 통해 됩니다. Steam에서 세키로 우클릭 > 속성 > 컨트롤러에서 켜세요. 지금까지는 Xbox 컨트롤러로만 테스트했습니다.
+
+**다른 장치가 원인인지 어떻게 알 수 있나요?**<br>
+Win+R을 누르고 `joy.cpl`을 입력한 뒤 Enter를 누르세요. 목록에 내 컨트롤러 말고 다른 것이 있다면 세키로가 그 장치를 보고 있을 수 있습니다.
+
 ## 피드백
 해결되었나요, 아닌가요? [이슈를 남겨 주세요](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ Windows와 다른 게임은 컨트롤러를 인식하는데 세키로만 무시�
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>팬이 만든 모드이며 FromSoftware 및 Activision과 관련이 없고 승인을 받지 않았습니다.</sub>
+
+<sub>세키로 컨트롤러 인식 안됨, 세키로 패드 인식 안됨, 세키로 컨트롤러 안됨 PC, 세키로 엑박 패드, 세키로 PS4 패드, 세키로 듀얼센스</sub>

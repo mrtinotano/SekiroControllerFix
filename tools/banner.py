@@ -1,4 +1,4 @@
-"""Draws img/banner.png (1280x720), used by the README and by Nexus Mods. Needs Pillow."""
+"""Draws docs/banner.png (1280x720), used by the README and by Nexus Mods. Needs Pillow."""
 import pathlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 K = 2; W, H = 1280 * K, 720 * K
@@ -23,5 +23,5 @@ def text(y, s, size, fill, face="georgiab.ttf"):
 text(500, "Sekiro Controller Fix", 84, "#ece6dc")
 text(580, "No controller detected? One file, nothing to configure.", 32, "#b9b1a6", "georgia.ttf")
 d.rectangle(S(560, 628, 720, 632), fill=red)
-out = pathlib.Path(__file__).resolve().parent.parent / "img/banner.png"
+out = pathlib.Path(__file__).resolve().parent.parent / "docs/banner.png"
 img.resize((1280, 720), Image.LANCZOS).save(out, optimize=True); print(out.name, out.stat().st_size)

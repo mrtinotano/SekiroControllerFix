@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="Risolve Sekiro: Shadows Die Twice che non rileva nessun controller su PC.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Scarica la mod</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">Dimmi se ha funzionato</a> ·
   <a href="https://ko-fi.com/adriamartin">Dona</a>
 </p>
@@ -76,6 +77,16 @@ I problemi sono stati **simulati** su un solo PC, con un controller Xbox via cav
 - Non si può combinare con un'altra mod che usa il nome `xinput1_3.dll`.
 - La DLL non è firmata, quindi un antivirus potrebbe segnalarla. Il codice è qui e puoi compilarla da te.
 
+## Domande frequenti
+**Sekiro non rileva il mio controller Xbox. Questa mod risolve?**<br>
+Se Windows e gli altri giochi vedono il controller e solo Sekiro lo ignora, è proprio il caso per cui è fatta questa mod.
+
+**Funziona con i controller PS4, PS5 (DualSense) o Switch Pro?**<br>
+Tramite Steam Input: in Steam, clic destro su Sekiro > Proprietà > Controller e attivalo. Per ora è stata provata solo con un controller Xbox.
+
+**Come capisco se la colpa è di un altro dispositivo?**<br>
+Premi Win+R, scrivi `joy.cpl` e premi Invio. Se nell'elenco compare qualcosa oltre al tuo controller, forse Sekiro sta ascoltando quel dispositivo.
+
 ## Riscontri
 Ha funzionato o no? [Apri una issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ La mod è gratuita. Se ti ha permesso di giocare e vuoi ringraziare per il lavor
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>Creata da un fan, non affiliata a FromSoftware o Activision né approvata da loro.</sub>
+
+<sub>Sekiro controller non funziona PC, Sekiro non rileva il controller, Sekiro non riconosce il controller, Sekiro controller Xbox, Sekiro controller PS4, Sekiro controller PS5</sub>

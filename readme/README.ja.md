@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="PC版『SEKIRO: SHADOWS DIE TWICE』がコントローラーをまったく認識しない不具合を修正します。">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Modをダウンロード</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">結果を報告する</a> ·
   <a href="https://ko-fi.com/adriamartin">寄付する</a>
 </p>
@@ -76,6 +77,16 @@ SEKIROはDirectInputのコントローラーを列挙し、どれがXbox用か�
 - `xinput1_3.dll`という名前を使う他のModとは併用できません。
 - DLLは署名されていないため、ウイルス対策ソフトが警告する場合があります。ソースはここにあり、自分でビルドできます。
 
+## よくある質問
+**SEKIROがXboxコントローラーを認識しません。これで直りますか？**<br>
+Windowsや他のゲームでは認識され、SEKIROだけが反応しない場合は、まさにこのModの対象です。
+
+**PS4、PS5（DualSense）、Switch Proコントローラーでも使えますか？**<br>
+Steam入力を使います。SteamでSEKIROを右クリック > プロパティ > コントローラーから有効にしてください。今のところXboxコントローラーでのみテストしています。
+
+**別のデバイスが原因かどうかは、どうすればわかりますか？**<br>
+Win+Rを押し、`joy.cpl`と入力してEnterを押します。使っているコントローラー以外のものが表示されたら、SEKIROがそのデバイスを見ている可能性があります。
+
 ## フィードバック
 直りましたか？ 直りませんでしたか？ [Issueを作成](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose)してください。
 
@@ -92,3 +103,5 @@ Modは無料です。おかげで遊べた、お礼がしたいという方は�
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>ファンによる制作物で、フロム・ソフトウェアおよびActivisionとは関係なく、承認も受けていません。</sub>
+
+<sub>SEKIRO コントローラー 認識しない, SEKIRO コントローラー 反応しない PC, 隻狼 コントローラー 効かない, SEKIRO PC パッド, SEKIRO PS4コントローラー, SEKIRO DualSense</sub>

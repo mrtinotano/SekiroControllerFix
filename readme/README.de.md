@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="Behebt, dass Sekiro: Shadows Die Twice auf dem PC keinen Controller erkennt.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Mod herunterladen</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">Sag mir, ob es geklappt hat</a> ·
   <a href="https://ko-fi.com/adriamartin">Spenden</a>
 </p>
@@ -76,6 +77,16 @@ Die Probleme wurden auf einem einzigen PC **simuliert**, mit kabelgebundenem Xbo
 - Er lässt sich nicht mit einem anderen Mod kombinieren, der den Namen `xinput1_3.dll` benutzt.
 - Die DLL ist nicht signiert, ein Virenscanner könnte sich also melden. Der Quellcode liegt hier, du kannst sie selbst bauen.
 
+## Häufige Fragen
+**Sekiro erkennt meinen Xbox-Controller nicht. Hilft dieser Mod?**<br>
+Wenn Windows und andere Spiele den Controller sehen und nur Sekiro ihn ignoriert, ist das genau der Fall, für den dieser Mod gemacht ist.
+
+**Funktioniert er mit PS4-, PS5- (DualSense) oder Switch-Pro-Controllern?**<br>
+Über Steam Input: in Steam Rechtsklick auf Sekiro > Eigenschaften > Controller und aktivieren. Getestet wurde bisher nur mit einem Xbox-Controller.
+
+**Woran erkenne ich, ob ein anderes Gerät schuld ist?**<br>
+Drücke Win+R, gib `joy.cpl` ein und bestätige. Steht in der Liste etwas anderes als dein Controller, hört Sekiro womöglich auf dieses Gerät.
+
 ## Rückmeldung
 Hat es geklappt oder nicht? [Öffne ein Issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ Der Mod ist kostenlos. Wenn du dank ihm spielen kannst und dich bedanken möchte
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>Von einem Fan gemacht, ohne Verbindung zu oder Unterstützung durch FromSoftware oder Activision.</sub>
+
+<sub>Sekiro Controller funktioniert nicht PC, Sekiro erkennt Controller nicht, Sekiro Controller wird nicht erkannt, Sekiro Xbox Controller, Sekiro PS4 Controller, Sekiro PS5 Controller</sub>

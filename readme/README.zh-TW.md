@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="修正 PC 版《隻狼：暗影雙死》完全偵測不到控制器的問題。">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>下載 Mod</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">告訴我是否有效</a> ·
   <a href="https://ko-fi.com/adriamartin">贊助</a>
 </p>
@@ -76,6 +77,16 @@ Windows 和其他遊戲都能辨識控制器，只有《隻狼》毫無反應。
 - 不能與同樣使用 `xinput1_3.dll` 檔名的其他 Mod 一起使用。
 - DLL 沒有數位簽章，防毒軟體可能會警告。原始碼就在這裡，你可以自行編譯。
 
+## 常見問題
+**《隻狼》偵測不到我的 Xbox 控制器，這個 Mod 能解決嗎？**<br>
+如果 Windows 和其他遊戲都能看到控制器，只有《隻狼》沒有反應，這正是本 Mod 針對的情況。
+
+**支援 PS4、PS5（DualSense）或 Switch Pro 控制器嗎？**<br>
+透過 Steam 輸入支援：在 Steam 中對《隻狼》按右鍵 > 內容 > 控制器，將其啟用。目前只用 Xbox 控制器測試過。
+
+**怎麼判斷是不是別的裝置造成的？**<br>
+按 Win+R，輸入 `joy.cpl` 並按 Enter。如果清單裡除了你的控制器還有別的東西，《隻狼》可能正在讀取那個裝置。
+
 ## 意見回饋
 有效還是無效？[建立一個 issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose)。
 
@@ -92,3 +103,5 @@ Mod 是免費的。如果它讓你玩到了遊戲，想表達感謝，可以[在
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>粉絲作品，與 FromSoftware 和 Activision 無關，也未獲其認可。</sub>
+
+<sub>隻狼 手把沒反應, 隻狼 手把不能用, 隻狼 偵測不到手把, 隻狼 控制器 PC, 隻狼 Xbox 手把, 隻狼 PS4 手把, 隻狼 PS5 手把</sub>

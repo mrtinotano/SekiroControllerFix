@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="Corrige Sekiro: Shadows Die Twice qui ne détecte aucune manette sur PC.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Télécharger le mod</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">Dites-moi si ça a marché</a> ·
   <a href="https://ko-fi.com/adriamartin">Faire un don</a>
 </p>
@@ -76,6 +77,16 @@ Les problèmes ont été **simulés** sur un seul PC, avec une manette Xbox fila
 - Il ne peut pas être combiné avec un autre mod utilisant le nom `xinput1_3.dll`.
 - La DLL n'est pas signée, un antivirus peut donc réagir. Le code source est ici et vous pouvez la compiler vous-même.
 
+## Questions fréquentes
+**Sekiro ne détecte pas ma manette Xbox. Ce mod règle-t-il le problème ?**<br>
+Si Windows et les autres jeux voient la manette et que seul Sekiro l'ignore, c'est exactement le cas pour lequel ce mod est fait.
+
+**Fonctionne-t-il avec les manettes PS4, PS5 (DualSense) ou Switch Pro ?**<br>
+Via Steam Input : dans Steam, clic droit sur Sekiro > Propriétés > Manette, puis activez-le. Pour l'instant, il n'a été testé qu'avec une manette Xbox.
+
+**Comment savoir si un autre périphérique est en cause ?**<br>
+Appuyez sur Win+R, tapez `joy.cpl` et validez. Si la liste affiche autre chose que votre manette, c'est peut-être ce périphérique que Sekiro écoute.
+
 ## Retours
 Ça a marché, ou pas ? [Ouvrez une issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ Le mod est gratuit. S'il vous a permis de jouer et que vous voulez remercier ce 
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>Créé par un fan, sans lien avec FromSoftware ni Activision, ni approbation de leur part.</sub>
+
+<sub>Sekiro manette ne fonctionne pas PC, Sekiro manette non détectée, Sekiro ne reconnaît pas la manette, Sekiro manette Xbox, Sekiro manette PS4, Sekiro manette PS5</sub>

@@ -2,6 +2,7 @@
 import pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 URL = "https://github.com/mrtinotano/SekiroControllerFix"
+SITE = "https://mrtinotano.github.io/SekiroControllerFix/"
 KOFI = "https://ko-fi.com/adriamartin"
 NAMES = {"en": "English", "es": "Español", "fr": "Français", "de": "Deutsch", "it": "Italiano", "pt": "Português (Brasil)",
          "ru": "Русский", "ja": "日本語", "ko": "한국어", "zh": "简体中文", "zh-TW": "繁體中文"}
@@ -231,6 +232,65 @@ T = {
  fan="粉絲作品，與 FromSoftware 和 Activision 無關，也未獲其認可。"),
 }
 
+# h_faq, then (question, answer) pairs and the search terms of each language. Also used by site.py.
+FAQ = {
+"en": ("Frequently asked questions", [
+  ("Sekiro does not detect my Xbox controller. Will this fix it?", "If Windows and other games see the controller and only Sekiro ignores it, that is the case this mod is made for."),
+  ("Does it work with PS4, PS5 (DualSense) or Switch Pro controllers?", "Through Steam Input: in Steam, right-click Sekiro > Properties > Controller and enable it. So far it has only been tested with an Xbox controller."),
+  ("How do I know if another device is the cause?", "Press Win+R, type `joy.cpl` and press Enter. If the list shows anything besides your controller, that device may be the one Sekiro is listening to.")],
+  "Sekiro controller not working, Sekiro not detecting controller, Sekiro controller fix PC, Sekiro Xbox controller not working, Sekiro PS4 controller, Sekiro PS5 DualSense, Sekiro gamepad not detected, Sekiro vJoy"),
+"es": ("Preguntas frecuentes", [
+  ("Sekiro no detecta mi mando de Xbox. ¿Esto lo arregla?", "Si Windows y otros juegos ven el mando y solo Sekiro lo ignora, ese es justo el caso para el que está hecho este mod."),
+  ("¿Funciona con mandos de PS4, PS5 (DualSense) o Switch Pro?", "A través de Steam Input: en Steam, clic derecho en Sekiro > Propiedades > Mando y actívalo. Por ahora solo se ha probado con un mando de Xbox."),
+  ("¿Cómo sé si la culpa es de otro dispositivo?", "Pulsa Win+R, escribe `joy.cpl` y pulsa Intro. Si en la lista aparece algo además de tu mando, puede que Sekiro le esté haciendo caso a ese dispositivo.")],
+  "Sekiro no detecta el mando, Sekiro mando no funciona PC, Sekiro no reconoce el mando, solución mando Sekiro, Sekiro mando Xbox, Sekiro mando PS4, Sekiro mando PS5"),
+"fr": ("Questions fréquentes", [
+  ("Sekiro ne détecte pas ma manette Xbox. Ce mod règle-t-il le problème ?", "Si Windows et les autres jeux voient la manette et que seul Sekiro l'ignore, c'est exactement le cas pour lequel ce mod est fait."),
+  ("Fonctionne-t-il avec les manettes PS4, PS5 (DualSense) ou Switch Pro ?", "Via Steam Input : dans Steam, clic droit sur Sekiro > Propriétés > Manette, puis activez-le. Pour l'instant, il n'a été testé qu'avec une manette Xbox."),
+  ("Comment savoir si un autre périphérique est en cause ?", "Appuyez sur Win+R, tapez `joy.cpl` et validez. Si la liste affiche autre chose que votre manette, c'est peut-être ce périphérique que Sekiro écoute.")],
+  "Sekiro manette ne fonctionne pas PC, Sekiro manette non détectée, Sekiro ne reconnaît pas la manette, Sekiro manette Xbox, Sekiro manette PS4, Sekiro manette PS5"),
+"de": ("Häufige Fragen", [
+  ("Sekiro erkennt meinen Xbox-Controller nicht. Hilft dieser Mod?", "Wenn Windows und andere Spiele den Controller sehen und nur Sekiro ihn ignoriert, ist das genau der Fall, für den dieser Mod gemacht ist."),
+  ("Funktioniert er mit PS4-, PS5- (DualSense) oder Switch-Pro-Controllern?", "Über Steam Input: in Steam Rechtsklick auf Sekiro > Eigenschaften > Controller und aktivieren. Getestet wurde bisher nur mit einem Xbox-Controller."),
+  ("Woran erkenne ich, ob ein anderes Gerät schuld ist?", "Drücke Win+R, gib `joy.cpl` ein und bestätige. Steht in der Liste etwas anderes als dein Controller, hört Sekiro womöglich auf dieses Gerät.")],
+  "Sekiro Controller funktioniert nicht PC, Sekiro erkennt Controller nicht, Sekiro Controller wird nicht erkannt, Sekiro Xbox Controller, Sekiro PS4 Controller, Sekiro PS5 Controller"),
+"it": ("Domande frequenti", [
+  ("Sekiro non rileva il mio controller Xbox. Questa mod risolve?", "Se Windows e gli altri giochi vedono il controller e solo Sekiro lo ignora, è proprio il caso per cui è fatta questa mod."),
+  ("Funziona con i controller PS4, PS5 (DualSense) o Switch Pro?", "Tramite Steam Input: in Steam, clic destro su Sekiro > Proprietà > Controller e attivalo. Per ora è stata provata solo con un controller Xbox."),
+  ("Come capisco se la colpa è di un altro dispositivo?", "Premi Win+R, scrivi `joy.cpl` e premi Invio. Se nell'elenco compare qualcosa oltre al tuo controller, forse Sekiro sta ascoltando quel dispositivo.")],
+  "Sekiro controller non funziona PC, Sekiro non rileva il controller, Sekiro non riconosce il controller, Sekiro controller Xbox, Sekiro controller PS4, Sekiro controller PS5"),
+"pt": ("Perguntas frequentes", [
+  ("O Sekiro não detecta meu controle de Xbox. Este mod resolve?", "Se o Windows e outros jogos veem o controle e só o Sekiro o ignora, é exatamente o caso para o qual este mod foi feito."),
+  ("Funciona com controles de PS4, PS5 (DualSense) ou Switch Pro?", "Pelo Steam Input: na Steam, clique direito em Sekiro > Propriedades > Controle e ative. Por enquanto só foi testado com um controle de Xbox."),
+  ("Como sei se a culpa é de outro dispositivo?", "Pressione Win+R, digite `joy.cpl` e aperte Enter. Se a lista mostrar algo além do seu controle, talvez o Sekiro esteja ouvindo esse dispositivo.")],
+  "Sekiro controle não funciona PC, Sekiro não detecta o controle, Sekiro não reconhece o controle, Sekiro controle Xbox, Sekiro controle PS4, Sekiro controle PS5"),
+"ru": ("Частые вопросы", [
+  ("Sekiro не видит мой геймпад Xbox. Мод поможет?", "Если Windows и другие игры видят геймпад, а игнорирует его только Sekiro, мод сделан именно для этого случая."),
+  ("Работает ли он с геймпадами PS4, PS5 (DualSense) или Switch Pro?", "Через Steam Input: в Steam правый клик по Sekiro > Свойства > Контроллер, затем включите его. Пока мод проверен только с геймпадом Xbox."),
+  ("Как понять, что виновато другое устройство?", "Нажмите Win+R, введите `joy.cpl` и нажмите Enter. Если в списке есть что-то кроме вашего геймпада, возможно, Sekiro слушает именно это устройство.")],
+  "Sekiro не видит геймпад, Sekiro не работает геймпад ПК, Sekiro не видит джойстик, Sekiro геймпад Xbox, Sekiro геймпад PS4, Sekiro DualSense"),
+"ja": ("よくある質問", [
+  ("SEKIROがXboxコントローラーを認識しません。これで直りますか？", "Windowsや他のゲームでは認識され、SEKIROだけが反応しない場合は、まさにこのModの対象です。"),
+  ("PS4、PS5（DualSense）、Switch Proコントローラーでも使えますか？", "Steam入力を使います。SteamでSEKIROを右クリック > プロパティ > コントローラーから有効にしてください。今のところXboxコントローラーでのみテストしています。"),
+  ("別のデバイスが原因かどうかは、どうすればわかりますか？", "Win+Rを押し、`joy.cpl`と入力してEnterを押します。使っているコントローラー以外のものが表示されたら、SEKIROがそのデバイスを見ている可能性があります。")],
+  "SEKIRO コントローラー 認識しない, SEKIRO コントローラー 反応しない PC, 隻狼 コントローラー 効かない, SEKIRO PC パッド, SEKIRO PS4コントローラー, SEKIRO DualSense"),
+"ko": ("자주 묻는 질문", [
+  ("세키로가 Xbox 컨트롤러를 인식하지 못합니다. 이걸로 해결되나요?", "Windows와 다른 게임은 컨트롤러를 인식하는데 세키로만 무시한다면, 바로 그런 경우를 위해 만든 모드입니다."),
+  ("PS4, PS5(DualSense), Switch Pro 컨트롤러도 되나요?", "Steam 입력을 통해 됩니다. Steam에서 세키로 우클릭 > 속성 > 컨트롤러에서 켜세요. 지금까지는 Xbox 컨트롤러로만 테스트했습니다."),
+  ("다른 장치가 원인인지 어떻게 알 수 있나요?", "Win+R을 누르고 `joy.cpl`을 입력한 뒤 Enter를 누르세요. 목록에 내 컨트롤러 말고 다른 것이 있다면 세키로가 그 장치를 보고 있을 수 있습니다.")],
+  "세키로 컨트롤러 인식 안됨, 세키로 패드 인식 안됨, 세키로 컨트롤러 안됨 PC, 세키로 엑박 패드, 세키로 PS4 패드, 세키로 듀얼센스"),
+"zh": ("常见问题", [
+  ("《只狼》检测不到我的 Xbox 手柄，这个 Mod 能解决吗？", "如果 Windows 和其他游戏都能看到手柄，只有《只狼》没有反应，这正是本 Mod 针对的情况。"),
+  ("支持 PS4、PS5（DualSense）或 Switch Pro 手柄吗？", "通过 Steam 输入支持：在 Steam 中右键《只狼》> 属性 > 控制器，将其启用。目前只用 Xbox 手柄测试过。"),
+  ("怎样判断是不是别的设备造成的？", "按 Win+R，输入 `joy.cpl` 并回车。如果列表里除了你的手柄还有别的东西，《只狼》可能正在读取那个设备。")],
+  "只狼 手柄没反应, 只狼 手柄不能用, 只狼 检测不到手柄, 只狼 PC 手柄, 只狼 Xbox 手柄, 只狼 PS4 手柄, 只狼 PS5 手柄"),
+"zh-TW": ("常見問題", [
+  ("《隻狼》偵測不到我的 Xbox 控制器，這個 Mod 能解決嗎？", "如果 Windows 和其他遊戲都能看到控制器，只有《隻狼》沒有反應，這正是本 Mod 針對的情況。"),
+  ("支援 PS4、PS5（DualSense）或 Switch Pro 控制器嗎？", "透過 Steam 輸入支援：在 Steam 中對《隻狼》按右鍵 > 內容 > 控制器，將其啟用。目前只用 Xbox 控制器測試過。"),
+  ("怎麼判斷是不是別的裝置造成的？", "按 Win+R，輸入 `joy.cpl` 並按 Enter。如果清單裡除了你的控制器還有別的東西，《隻狼》可能正在讀取那個裝置。")],
+  "隻狼 手把沒反應, 隻狼 手把不能用, 隻狼 偵測不到手把, 隻狼 控制器 PC, 隻狼 Xbox 手把, 隻狼 PS4 手把, 隻狼 PS5 手把"),
+}
+
 def page(lang):
     t = T[lang]; up = "" if lang == "en" else "../"
     path = lambda l: up + ("README.md" if l == "en" else f"readme/README.{l}.md")
@@ -238,10 +298,11 @@ def page(lang):
     rows = "\n".join(f"| {r} | {'✅ ' + t['yes'] if i in (0, 3) else '❌ ' + t['no']} |" for i, r in enumerate(t["rows"]))
     steps = "\n".join(f"{i}. {s}" for i, s in enumerate(t["inst"], 1))
     lims = "\n".join(f"- {x}" for x in t["lim"])
+    faq = "\n\n".join(f"**{q}**<br>\n{a}" for q, a in FAQ[lang][1])
     badge = "https://img.shields.io"
     s = f"""<!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="{up}img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="{up}docs/banner.png" width="860" alt="{t['tag']}">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -265,6 +326,7 @@ def page(lang):
 
 <p align="center">
   <a href="{{url}}/releases/latest"><b>{t['dl']}</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="{{url}}/issues/new/choose">{t['rep']}</a> ·
   <a href="{{kofi}}">{t['don']}</a>
 </p>
@@ -299,6 +361,9 @@ def page(lang):
 ## {t['h_lim']}
 {lims}
 
+## {FAQ[lang][0]}
+{faq}
+
 ## {t['h_fb']}
 {t['fb']}
 
@@ -315,11 +380,13 @@ def page(lang):
 <a href="{{kofi}}"><img src="{badge}/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>{t['fan']}</sub>
+
+<sub>{FAQ[lang][2]}</sub>
 """
     return s.replace("{url}", URL).replace("{kofi}", KOFI)
 
 if __name__ == "__main__":
-    assert set(T) == set(NAMES) and all(T[l].keys() == T["en"].keys() for l in T)
+    assert set(T) == set(NAMES) == set(FAQ) and all(len(f[1]) == 3 for f in FAQ.values()) and all(T[l].keys() == T["en"].keys() for l in T)
     for l in T:
         assert [len(T[l][k]) for k in ("inst", "th", "rows", "lim", "dev")] == [3, 2, 4, 4, 3], l
         out = ROOT / ("README.md" if l == "en" else f"readme/README.{l}.md")

@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="Arregla que Sekiro: Shadows Die Twice no detecte ningún mando en PC.">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>Descargar el mod</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">Cuéntame si te ha funcionado</a> ·
   <a href="https://ko-fi.com/adriamartin">Donar</a>
 </p>
@@ -76,6 +77,16 @@ Los problemas se **simularon** en un solo PC, con un mando de Xbox por cable y S
 - No se puede combinar con otro mod que use el nombre `xinput1_3.dll`.
 - La DLL no está firmada, así que un antivirus puede quejarse. El código está aquí y puedes compilarla tú.
 
+## Preguntas frecuentes
+**Sekiro no detecta mi mando de Xbox. ¿Esto lo arregla?**<br>
+Si Windows y otros juegos ven el mando y solo Sekiro lo ignora, ese es justo el caso para el que está hecho este mod.
+
+**¿Funciona con mandos de PS4, PS5 (DualSense) o Switch Pro?**<br>
+A través de Steam Input: en Steam, clic derecho en Sekiro > Propiedades > Mando y actívalo. Por ahora solo se ha probado con un mando de Xbox.
+
+**¿Cómo sé si la culpa es de otro dispositivo?**<br>
+Pulsa Win+R, escribe `joy.cpl` y pulsa Intro. Si en la lista aparece algo además de tu mando, puede que Sekiro le esté haciendo caso a ese dispositivo.
+
 ## Opiniones
 ¿Te ha funcionado o no? [Abre un issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose).
 
@@ -92,3 +103,5 @@ El mod es gratis. Si te ha permitido jugar y quieres agradecer el trabajo, puede
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>Hecho por un fan, sin relación con FromSoftware ni Activision ni respaldo suyo.</sub>
+
+<sub>Sekiro no detecta el mando, Sekiro mando no funciona PC, Sekiro no reconoce el mando, solución mando Sekiro, Sekiro mando Xbox, Sekiro mando PS4, Sekiro mando PS5</sub>

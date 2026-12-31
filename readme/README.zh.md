@@ -1,6 +1,6 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../img/banner.png" width="860" alt="Sekiro Controller Fix">
+  <img src="../docs/banner.png" width="860" alt="修复 PC 版《只狼：影逝二度》完全检测不到手柄的问题。">
 </p>
 
 <h1 align="center">Sekiro Controller Fix</h1>
@@ -34,6 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/mrtinotano/SekiroControllerFix/releases/latest"><b>下载 Mod</b></a> ·
+  <a href="https://www.nexusmods.com/sekiro/mods/3094">Nexus Mods</a> ·
   <a href="https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose">告诉我是否有效</a> ·
   <a href="https://ko-fi.com/adriamartin">捐助</a>
 </p>
@@ -76,6 +77,16 @@ Windows 和其他游戏都能识别手柄，只有《只狼》毫无反应。换
 - 不能与同样使用 `xinput1_3.dll` 文件名的其他 Mod 一起使用。
 - DLL 没有数字签名，杀毒软件可能会报警。源代码就在这里，你可以自行编译。
 
+## 常见问题
+**《只狼》检测不到我的 Xbox 手柄，这个 Mod 能解决吗？**<br>
+如果 Windows 和其他游戏都能看到手柄，只有《只狼》没有反应，这正是本 Mod 针对的情况。
+
+**支持 PS4、PS5（DualSense）或 Switch Pro 手柄吗？**<br>
+通过 Steam 输入支持：在 Steam 中右键《只狼》> 属性 > 控制器，将其启用。目前只用 Xbox 手柄测试过。
+
+**怎样判断是不是别的设备造成的？**<br>
+按 Win+R，输入 `joy.cpl` 并回车。如果列表里除了你的手柄还有别的东西，《只狼》可能正在读取那个设备。
+
 ## 反馈
 有效还是无效？[提交一个 issue](https://github.com/mrtinotano/SekiroControllerFix/issues/new/choose)。
 
@@ -92,3 +103,5 @@ Mod 是免费的。如果它让你玩上了游戏，想表示感谢，可以[在
 <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 
 <sub>粉丝作品，与 FromSoftware 和 Activision 无关，也未获其认可。</sub>
+
+<sub>只狼 手柄没反应, 只狼 手柄不能用, 只狼 检测不到手柄, 只狼 PC 手柄, 只狼 Xbox 手柄, 只狼 PS4 手柄, 只狼 PS5 手柄</sub>
